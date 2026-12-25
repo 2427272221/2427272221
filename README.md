@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=2,3,5,7,12&height=250&section=header&text=pub.kk&fontSize=64&fontAlignY=42&desc=Software%20Engineering%20%C3%97%20Bioinformatics&descAlignY=64&descSize=21&animation=fadeIn" width="100%" alt="header" />
+<img src="assets/banner.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics, UMAP cell clusters" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
@@ -47,6 +47,14 @@ $ echo $MOTTO
 Every minute counts.
 ```
 
+<div align="center">
+
+| 🧫 96,699 | 👥 16 位患者 | 🔬 26 → 16 | 📍 3,858 | ✅ 7 项 |
+|:---:|:---:|:---:|:---:|:---:|
+| 质控后细胞 | 10 对配对 | 簇 → 大类注释 | Visium spot | 稳健组成变化 |
+
+</div>
+
 ## 🧬 研究兴趣 · Research Interests
 
 | 方向 | 关心的问题 |
@@ -55,6 +63,17 @@ Every minute counts.
 | **空间转录组** | 细胞在组织中的邻域关系是否支持通讯推断？TLS 等结构如何定位与分级？ |
 | **癌症基因组学** | 突变谱与免疫构成之间有什么关联？变异功能如何用计算方法评估？ |
 | **生物医学机器学习** | 蛋白质语言模型、图谱交互工具等计算方法如何服务于生物学问题？ |
+
+<div align="center">
+
+![scRNA-seq](https://img.shields.io/badge/scRNA--seq-2C9CBF?style=flat-square)
+![Spatial](https://img.shields.io/badge/Spatial%20Transcriptomics-6A5ACD?style=flat-square)
+![TME](https://img.shields.io/badge/Tumor%20Microenvironment-f7768e?style=flat-square)
+![Harmony](https://img.shields.io/badge/Harmony-7aa2f7?style=flat-square)
+![LIANA](https://img.shields.io/badge/LIANA-9ece6a?style=flat-square)
+![CLR](https://img.shields.io/badge/CLR%20%2B%20BH-e0af68?style=flat-square)
+
+</div>
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
@@ -202,6 +221,25 @@ flowchart LR
 ## 📌 工作原则 · Principles
 
 > **结论的强度不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
+
+<details>
+<summary><b>💬 几个常被问到的问题</b></summary>
+
+<br/>
+
+**为什么统计以患者为单位，而不是细胞？**
+96,699 个细胞来自 16 位患者，细胞之间不独立。拿细胞数当样本量会把 p 值刷到虚假显著——这是单细胞组成分析最常见的伪重复陷阱。
+
+**为什么阴性结果也写进报告？**
+拟时序不支持教科书轨迹、Treg 空间邻近不成立，这些同样是信息。只报阳性结果的项目，经不起追问。
+
+**空间部分为什么标注探索性？**
+Visium 切片是肺鳞癌，单细胞参考是肺腺癌。跨组织学类型的解卷积结论强度必须降级，B 谱系聚集区是其中证据最扎实的一项。
+
+**代码和数据能复现吗？**
+环境版本锁定、参数决策留痕、关键结论有独立复算脚本；原始数据为公开数据集，可从 GEO 与 10x 重新获取。
+
+</details>
 
 ## 🤝 合作与交流 · Collaboration
 
