@@ -223,6 +223,35 @@ flowchart LR
 
 <br/>
 
+<br/>
+
+### 🎮 更多动态 · More Live Cards
+
+<img src="https://readmefx.potenfyr.in/achievements?username=2427272221&limit=15&theme=tokyo-night" alt="GitHub achievements" />
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center"><img src="https://readmefx.potenfyr.in/pulse?username=2427272221&animate=true&width=420&theme=tokyo-night" alt="Year pulse" /></td>
+<td align="center"><img src="https://readmefx.potenfyr.in/hours?username=2427272221&tz=Asia%2FShanghai&theme=tokyo-night" alt="Commit hours" /></td>
+</tr>
+<tr>
+<td align="center"><img src="https://readmefx.potenfyr.in/leetcode?username=pubkk&theme=tokyo-night" alt="LeetCode" /></td>
+<td align="center"><img src="https://readmefx.potenfyr.in/yearstrip?username=2427272221&years=3&animate=true&width=420&theme=tokyo-night" alt="Year strip" /></td>
+</tr>
+</table>
+
+<br/>
+
+<img src="https://readmefx.potenfyr.in/timeline?username=2427272221&limit=4&theme=tokyo-night" alt="Recent activity" />
+
+<br/><br/>
+
+<img src="https://readmefx.potenfyr.in/joke?source=auto&sfw=true&theme=tokyo-night&width=680" alt="Dev joke" />
+
+<br/><br/>
+
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 
 </div>
