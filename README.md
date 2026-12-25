@@ -10,8 +10,6 @@
 [![GitHub](https://img.shields.io/badge/GitHub-2427272221-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2427272221)
 ![Focus](https://img.shields.io/badge/Focus-Biomedical%20Data%20Science-2C9CBF?style=for-the-badge)
 
-[![Followers](https://img.shields.io/github/followers/2427272221?style=flat-square&logo=github&label=Followers&color=2C9CBF)](https://github.com/2427272221)
-![Profile views](https://komarev.com/ghpvc/?username=2427272221&style=flat-square&color=2C9CBF&label=Profile+views)
 [![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&logo=github&label=fushiproj&color=6A5ACD)](https://github.com/2427272221/fushiproj)
 
 </div>
@@ -29,12 +27,6 @@
 | 🔭 当前专注 | 🌱 正在学习 | 🧭 下一步 | 📫 联系我 |
 |:---:|:---:|:---:|:---:|
 | 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | 跨队列复现 · TCGA 互证<br/>交互式图谱浏览器 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
-
-<div align="center">
-
-<img src="https://readmefx.potenfyr.in/neofetch?username=2427272221&theme=tokyo-night" alt="Terminal card" />
-
-</div>
 
 ```bash
 $ whoami
@@ -207,72 +199,6 @@ flowchart LR
 - [ ] TLS 成熟度分级与巨噬亚群功能状态拆分
 - [ ] 交互式单细胞图谱浏览器（UMAP / 基因查询 / 空间视图）
 - [ ] 蛋白质语言模型变异效应评估小模块
-
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
-
-## 📊 GitHub 数据 · Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=2427272221&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=2427272221&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=2427272221&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-<br/><br/>
-
-<img src="https://readmefx.potenfyr.in/activity?username=2427272221&theme=tokyo-night" width="100%" alt="Contribution heatmap" />
-
-<br/><br/>
-
-<img src="https://readmefx.potenfyr.in/achievements?username=2427272221&limit=15&theme=tokyo-night" alt="GitHub achievements" />
-
-### 🐍 贡献可视化 · Contribution Visuals
-
-[![Contribution snake](https://gitshine.com/card/2427272221?layout=snake&theme=tokyonight)](https://github.com/2427272221)
-
-[![3D contribution city](https://gitshine.com/card/2427272221?layout=city&theme=tokyonight)](https://github.com/2427272221)
-
-</div>
-
-<details>
-<summary><b>🎮 更多动态卡片（点开）</b></summary>
-
-<br/>
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center"><img src="https://readmefx.potenfyr.in/pulse?username=2427272221&animate=true&width=420&theme=tokyo-night" alt="Year pulse" /></td>
-<td align="center"><img src="https://readmefx.potenfyr.in/hours?username=2427272221&tz=Asia%2FShanghai&theme=tokyo-night" alt="Commit hours" /></td>
-</tr>
-<tr>
-<td align="center" colspan="2"><img src="https://readmefx.potenfyr.in/yearstrip?username=2427272221&years=3&animate=true&width=560&theme=tokyo-night" alt="Year strip" /></td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://readmefx.potenfyr.in/timeline?username=2427272221&limit=4&theme=tokyo-night" alt="Recent activity" />
-
-<br/><br/>
-
-<img src="https://readmefx.potenfyr.in/joke?source=auto&sfw=true&theme=tokyo-night&width=680" alt="Dev joke" />
-
-</div>
-
-</details>
-
-<br/>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
-
-</div>
 
 ---
 
