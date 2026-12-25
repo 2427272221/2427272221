@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,5,7&height=210&section=header&text=kk&fontSize=72&fontAlignY=38&desc=Software%20Engineering%20%C3%97%20Bioinformatics&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=2,3,5,7,12&height=250&section=header&text=kk&fontSize=84&fontAlignY=42&desc=Software%20Engineering%20%C3%97%20Bioinformatics&descAlignY=64&descSize=21&animation=fadeIn" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
@@ -10,9 +10,13 @@
 [![GitHub](https://img.shields.io/badge/GitHub-2427272221-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2427272221)
 ![Focus](https://img.shields.io/badge/Focus-Biomedical%20Data%20Science-2C9CBF?style=for-the-badge)
 
+[![Followers](https://img.shields.io/github/followers/2427272221?style=flat-square&logo=github&label=Followers&color=2C9CBF)](https://github.com/2427272221)
+![Profile views](https://komarev.com/ghpvc/?username=2427272221&style=flat-square&color=2C9CBF&label=Profile+views)
+[![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&logo=github&label=fushiproj&color=6A5ACD)](https://github.com/2427272221/fushiproj)
+
 </div>
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
 ## 👋 关于我 · About Me
 
@@ -35,11 +39,17 @@
 | **癌症基因组学** | 突变谱与免疫构成之间有什么关联？变异功能如何用计算方法评估？ |
 | **生物医学机器学习** | 蛋白质语言模型、图谱交互工具等计算方法如何服务于生物学问题？ |
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
 ## ⭐ 精选项目 · Featured Project
 
 ### [fushiproj — 肺腺癌单细胞与空间转录组肿瘤微环境图谱](https://github.com/2427272221/fushiproj)
+
+<div align="center">
+
+[![fushiproj](https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true)](https://github.com/2427272221/fushiproj)
+
+</div>
 
 > 基于公开数据 **GSE131907** 与 **10x Visium** 肺癌切片，构建从质控、整合、聚类注释，到组成统计、亚群分析、拟时序、细胞通讯与空间定位的完整分析链路。核心问题：**肿瘤组织相对配对正常组织，免疫构成发生了什么可信的偏移？**
 
@@ -54,6 +64,7 @@
 </div>
 
 ```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1a1b27','primaryTextColor':'#c0caf5','primaryBorderColor':'#2C9CBF','lineColor':'#7aa2f7'}}}%%
 flowchart LR
     A["GSE131907<br/>100,217 cells"] --> B["QC<br/>96,699 retained"]
     B --> C["HVG 3,000 · PCA 30<br/>Harmony integration"]
@@ -114,7 +125,7 @@ flowchart LR
 | 跨队列复现 | 第二队列验证核心结论 | 📋 计划 |
 | 交互图谱 UI | UMAP / 组成 / 基因查询 / 空间视图 | 📋 计划 |
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
 ## 🛠️ 我能做什么 · What I Do
 
@@ -177,7 +188,7 @@ flowchart LR
 - [ ] 交互式单细胞图谱浏览器（UMAP / 基因查询 / 空间视图）
 - [ ] 蛋白质语言模型变异效应评估小模块
 
----
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
 ## 📊 GitHub 数据 · Stats
 
@@ -193,6 +204,20 @@ flowchart LR
 <br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=2427272221&theme=tokyo-night&hide_border=true" width="100%" alt="Activity graph" />
+
+<br/>
+
+<img src="https://github-profile-trophy.vercel.app/?username=2427272221&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=6" alt="Trophies" />
+
+<br/><br/>
+
+### 🐍 贡献蛇 · Contribution Snake
+
+[![Contribution snake](https://gitshine.com/card/2427272221?layout=snake&theme=tokyonight)](https://github.com/2427272221)
+
+<br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 
 </div>
 
