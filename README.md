@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=2,3,5,7,12&height=250&section=header&text=kk&fontSize=84&fontAlignY=42&desc=Software%20Engineering%20%C3%97%20Bioinformatics&descAlignY=64&descSize=21&animation=fadeIn" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=2,3,5,7,12&height=250&section=header&text=pub.kk&fontSize=64&fontAlignY=42&desc=Software%20Engineering%20%C3%97%20Bioinformatics&descAlignY=64&descSize=21&animation=fadeIn" width="100%" alt="header" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
@@ -20,7 +20,7 @@
 
 ## 👋 关于我 · About Me
 
-中北大学**软件工程**本科在读（2022–2026），正在把软件工程的工程化思维带进**生物信息学**：关注癌症基因组学、单细胞与空间转录组，以及机器学习在生物医学数据中的应用。
+我是 **pub.kk**，中北大学**软件工程**本科在读（2022–2026），正在把软件工程的工程化思维带进**生物信息学**：关注癌症基因组学、单细胞与空间转录组，以及机器学习在生物医学数据中的应用。
 
 我做分析的习惯是：先把数据处理成**可复现的流水线**，再用**患者层面**的统计下结论——96,699 个细胞不等于 96,699 个样本，伪重复是我最警惕的坑。弱信号降级、阴性结果如实报告、每个参数留决策记录，这是我认为一个项目「真做过」的证据。
 
@@ -38,7 +38,7 @@
 
 ```bash
 $ whoami
-kk — software engineering × bioinformatics
+pub.kk — software engineering × bioinformatics
 
 $ cat focus.txt
 single-cell RNA-seq · spatial transcriptomics · cancer genomics
@@ -221,35 +221,28 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com/?user=2427272221&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=2427272221&theme=tokyo-night&hide_border=true" width="100%" alt="Activity graph" />
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=2427272221&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=6" alt="Trophies" />
-
 <br/><br/>
 
-### 🐍 贡献蛇 · Contribution Snake
+<img src="https://readmefx.potenfyr.in/activity?username=2427272221&theme=tokyo-night" width="100%" alt="Contribution heatmap" />
 
-[![Contribution snake](https://gitshine.com/card/2427272221?layout=snake&theme=tokyonight)](https://github.com/2427272221)
-
-<br/>
-
-### 🏙️ 3D 贡献城市 · Contribution City
-
-[![3D contribution city](https://gitshine.com/card/2427272221?layout=city&theme=tokyonight)](https://github.com/2427272221)
-
-<br/>
-
-<br/>
-
-### 🎮 更多动态 · More Live Cards
+<br/><br/>
 
 <img src="https://readmefx.potenfyr.in/achievements?username=2427272221&limit=15&theme=tokyo-night" alt="GitHub achievements" />
 
-<br/><br/>
+### 🐍 贡献可视化 · Contribution Visuals
+
+[![Contribution snake](https://gitshine.com/card/2427272221?layout=snake&theme=tokyonight)](https://github.com/2427272221)
+
+[![3D contribution city](https://gitshine.com/card/2427272221?layout=city&theme=tokyonight)](https://github.com/2427272221)
+
+</div>
+
+<details>
+<summary><b>🎮 更多动态卡片（点开）</b></summary>
+
+<br/>
+
+<div align="center">
 
 <table>
 <tr>
@@ -257,8 +250,7 @@ flowchart LR
 <td align="center"><img src="https://readmefx.potenfyr.in/hours?username=2427272221&tz=Asia%2FShanghai&theme=tokyo-night" alt="Commit hours" /></td>
 </tr>
 <tr>
-<td align="center"><img src="https://readmefx.potenfyr.in/leetcode?username=pubkk&theme=tokyo-night" alt="LeetCode" /></td>
-<td align="center"><img src="https://readmefx.potenfyr.in/yearstrip?username=2427272221&years=3&animate=true&width=420&theme=tokyo-night" alt="Year strip" /></td>
+<td align="center" colspan="2"><img src="https://readmefx.potenfyr.in/yearstrip?username=2427272221&years=3&animate=true&width=560&theme=tokyo-night" alt="Year strip" /></td>
 </tr>
 </table>
 
@@ -270,7 +262,13 @@ flowchart LR
 
 <img src="https://readmefx.potenfyr.in/joke?source=auto&sfw=true&theme=tokyo-night&width=680" alt="Dev joke" />
 
-<br/><br/>
+</div>
+
+</details>
+
+<br/>
+
+<div align="center">
 
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Quote" />
 
