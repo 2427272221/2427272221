@@ -21,7 +21,7 @@
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
-## 👋 关于我 · About Me
+<h2 align="center">👋 关于我 · About Me</h2>
 
 我是 **pub.kk**，中北大学**软件工程**本科在读（2022–2026），正在把软件工程的工程化思维带进**生物信息学**：关注癌症基因组学、单细胞与空间转录组，以及机器学习在生物医学数据中的应用。
 
@@ -55,7 +55,7 @@ Every minute counts.
 
 </div>
 
-## 🧬 研究兴趣 · Research Interests
+<h2 align="center">🧬 研究兴趣 · Research Interests</h2>
 
 | 方向 | 关心的问题 |
 |---|---|
@@ -77,13 +77,19 @@ Every minute counts.
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
-## ⭐ 精选项目 · Featured Project
+<h2 align="center">⭐ 精选项目 · Featured Project</h2>
 
 ### [fushiproj — 肺腺癌单细胞与空间转录组肿瘤微环境图谱](https://github.com/2427272221/fushiproj)
 
 <div align="center">
 
-[![fushiproj](https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true)](https://github.com/2427272221/fushiproj)
+<a href="https://github.com/2427272221/fushiproj">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true" />
+<source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=default&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true" alt="fushiproj repository card" />
+</picture>
+</a>
 
 </div>
 
@@ -113,6 +119,14 @@ flowchart LR
     G --> J["Treg ↑ · NK ↓"]
     H --> K["TLS candidate region"]
 ```
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_annotation_umap.png" width="68%" alt="16 major cell types UMAP" />
+
+<sub>16 大类注释 UMAP · 96,699 个细胞的真实图谱，不是示意图</sub>
+
+</div>
 
 #### 📊 关键数字
 
@@ -172,7 +186,7 @@ flowchart LR
 
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
-## 🛠️ 我能做什么 · What I Do
+<h2 align="center">🛠️ 我能做什么 · What I Do</h2>
 
 | 🧬 生物医学数据分析 | 📈 通用数据处理 | 💻 软件开发 |
 |---|---|---|
@@ -181,7 +195,7 @@ flowchart LR
 | 通讯推断与空间定位 | 统计检验与效应量报告 | 可复现流水线与版本管理 |
 | 学术图表与分析报告 | 可视化与数据报告 | 交互式数据探索工具（规划中） |
 
-## 🧰 技术栈 · Tech Stack
+<h2 align="center">🧰 技术栈 · Tech Stack</h2>
 
 <div align="center">
 
@@ -218,7 +232,7 @@ flowchart LR
 | 可视化 | Matplotlib / Jupyter | UMAP、组成图、空间权重图、学术图表 |
 | 工程 | Git / WSL2 / Micromamba | 分阶段提交、环境隔离、可复现运行 |
 
-## 📌 工作原则 · Principles
+<h2 align="center">📌 工作原则 · Principles</h2>
 
 > **结论的强度不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
 
@@ -241,13 +255,13 @@ Visium 切片是肺鳞癌，单细胞参考是肺腺癌。跨组织学类型的�
 
 </details>
 
-## 🤝 合作与交流 · Collaboration
+<h2 align="center">🤝 合作与交流 · Collaboration</h2>
 
 - **数据分析合作**：单细胞 / 空间转录组分析、通用数据清洗与统计报告，交付带决策记录与可复现代码
 - **学术交流**：肿瘤免疫微环境、空间组学方法、生物医学机器学习，欢迎邮件讨论
 - **反馈**：项目方法或结论有疑问，欢迎在 [fushiproj Issues](https://github.com/2427272221/fushiproj/issues) 提问，我会按证据强度回复
 
-## 🚀 路线图 · Roadmap
+<h2 align="center">🚀 路线图 · Roadmap</h2>
 
 - [x] 单细胞图谱：质控 → 注释 → 组成 → 亚群 → 通讯
 - [x] 空间转录组：解卷积与 TLS 候选区域定位
@@ -265,6 +279,8 @@ Visium 切片是肺鳞癌，单细胞参考是肺腺癌。跨组织学类型的�
 对单细胞、空间组学或数据分析合作感兴趣，欢迎邮件联系。
 
 **Every minute counts.**
+
+<sub>[⬆ 回到顶部](#-关于我--about-me)</sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,3,5,7&height=110&section=footer" width="100%" alt="footer" />
 
