@@ -1,3 +1,5 @@
+<!-- 维护说明：内容随项目进展更新；统计类卡片待仓库与贡献数据充实后再加；公开场合只用 pub.kk。 -->
+
 <div align="center">
 
 <img src="assets/banner.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics, UMAP cell clusters" />
@@ -19,7 +21,7 @@
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="divider" /></div>
 
 <h2 align="center">👋 关于我 · About Me</h2>
 
@@ -75,7 +77,7 @@ Every minute counts.
 
 </div>
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="divider" /></div>
 
 <h2 align="center">⭐ 精选项目 · Featured Project</h2>
 
@@ -184,7 +186,7 @@ flowchart LR
 | [📊 results](https://github.com/2427272221/fushiproj/tree/main/results) | 图件与汇总表，结论数字可逐项回查 |
 | [⚙️ scripts](https://github.com/2427272221/fushiproj/tree/main/scripts) | 环境验证与独立复算脚本 |
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
+<div align="center"><img src="assets/divider.svg" width="100%" alt="divider" /></div>
 
 <h2 align="center">🛠️ 我能做什么 · What I Do</h2>
 
