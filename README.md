@@ -11,6 +11,11 @@
 ![Focus](https://img.shields.io/badge/Focus-Biomedical%20Data%20Science-2C9CBF?style=for-the-badge)
 
 [![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&logo=github&label=fushiproj&color=6A5ACD)](https://github.com/2427272221/fushiproj)
+[![fushiproj language](https://img.shields.io/github/languages/top/2427272221/fushiproj?style=flat-square&label=main%20language&color=3776AB)](https://github.com/2427272221/fushiproj)
+
+**道阻且长，行则将至。**
+
+[关于我](#-关于我--about-me) · [研究兴趣](#-研究兴趣--research-interests) · [精选项目](#-精选项目--featured-project) · [我能做什么](#️-我能做什么--what-i-do) · [技术栈](#-技术栈--tech-stack) · [路线图](#-路线图--roadmap)
 
 </div>
 
@@ -137,6 +142,15 @@ flowchart LR
 | 跨队列复现 | 第二队列验证核心结论 | 📋 计划 |
 | 交互图谱 UI | UMAP / 组成 / 基因查询 / 空间视图 | 📋 计划 |
 
+#### 🧭 仓库导航
+
+| 入口 | 看什么 |
+|---|---|
+| [📓 notebooks](https://github.com/2427272221/fushiproj/tree/main/notebooks) | 按任务编号的分析记录：质控、整合、聚类、注释、亚群、拟时序、通讯、空间 |
+| [📝 notes](https://github.com/2427272221/fushiproj/tree/main/notes) | 参数决策记录与各阶段定版报告——为什么选这个分辨率、为什么报阴性 |
+| [📊 results](https://github.com/2427272221/fushiproj/tree/main/results) | 图件与汇总表，结论数字可逐项回查 |
+| [⚙️ scripts](https://github.com/2427272221/fushiproj/tree/main/scripts) | 环境验证与独立复算脚本 |
+
 <div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=2,3,5,7&height=5" width="100%" alt="divider" /></div>
 
 ## 🛠️ 我能做什么 · What I Do
@@ -188,6 +202,12 @@ flowchart LR
 ## 📌 工作原则 · Principles
 
 > **结论的强度不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
+
+## 🤝 合作与交流 · Collaboration
+
+- **数据分析合作**：单细胞 / 空间转录组分析、通用数据清洗与统计报告，交付带决策记录与可复现代码
+- **学术交流**：肿瘤免疫微环境、空间组学方法、生物医学机器学习，欢迎邮件讨论
+- **反馈**：项目方法或结论有疑问，欢迎在 [fushiproj Issues](https://github.com/2427272221/fushiproj/issues) 提问，我会按证据强度回复
 
 ## 🚀 路线图 · Roadmap
 
