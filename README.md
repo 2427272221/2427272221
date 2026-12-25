@@ -30,6 +30,26 @@
 |:---:|:---:|:---:|:---:|
 | 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | 跨队列复现 · TCGA 互证<br/>交互式图谱浏览器 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
 
+<div align="center">
+
+<img src="https://readmefx.potenfyr.in/neofetch?username=2427272221&theme=tokyo-night" alt="Terminal card" />
+
+</div>
+
+```bash
+$ whoami
+kk — software engineering × bioinformatics
+
+$ cat focus.txt
+single-cell RNA-seq · spatial transcriptomics · cancer genomics
+
+$ ./run_pipeline.sh --data GSE131907 --stats patient-level
+✓ QC 96,699 cells  ✓ Harmony + Leiden  ✓ CLR paired test  ✓ 7 robust changes
+
+$ echo $MOTTO
+Every minute counts.
+```
+
 ## 🧬 研究兴趣 · Research Interests
 
 | 方向 | 关心的问题 |
