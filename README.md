@@ -28,6 +28,8 @@
 |:---:|:---:|:---:|:---:|:---:|
 | 质控后细胞 | 10 对肿瘤–正常配对 | 簇 → 大类注释 | Visium spot | 稳健组成变化 |
 
+<div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
 ## 项目
 
 ### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
@@ -63,6 +65,8 @@
 
 内镜视频实时息肉检测与追踪：C++20 三线程流水线、无锁 SPSC 覆盖环、AVX2 预处理、ONNX Runtime CPU 推理、ByteTrack 风格追踪、FastAPI/WebSocket 控制台。工程实践项目，非医疗器械。
 
+<div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
 ## 研究兴趣
 
 | 方向 | 关心的问题 |
@@ -72,12 +76,18 @@
 | 癌症基因组学 | 突变谱与免疫构成有何关联？变异功能如何计算评估？ |
 | 生物医学 ML | 蛋白质语言模型与图谱交互工具如何服务生物学问题？ |
 
+<div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
 ## 技术栈
 
 **分析** Scanpy / AnnData / Squidpy · pandas / NumPy / scikit-learn · Matplotlib
+<div align="center"><img src="assets/orbit.svg" width="78%" alt="tech orbit" /></div>
+
 <div align="center"><img src="https://skillicons.dev/icons?i=py,cpp,ts,astro,threejs,git,github,linux,vscode&theme=dark" alt="tech stack" /></div>
 
 **工程** Python · C++20 · TypeScript / Astro / Three.js · ONNX Runtime · Git / WSL2 / Micromamba
+
+<div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
 ## 近期动态
 
@@ -95,3 +105,5 @@
 *Every minute counts.*
 
 </div>
+
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:2C9CBF,100:bb9af7&height=110&section=footer" width="100%" alt="" /></div>
