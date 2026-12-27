@@ -32,13 +32,9 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-<div align="center">
+<div align="center"><img src="assets/armillary.svg" width="100%" alt="浑天仪 · 太极星图" /></div>
 
-<img src="assets/taijitu.svg" width="150" alt="太极八卦" />
-
-<sub>阴阳相推，星图自转 · ☰☱☲☳☴☵☶☷</sub>
-
-</div>
+<div align="center"><sub>阴阳相推，星图自转</sub></div>
 
 ## 三条线，一个人
 
