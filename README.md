@@ -20,11 +20,11 @@
 
 ---
 
-我是 **pub.kk**，中北大学软件工程本科在读（2022–2026），把软件工程的工程化思维带进生物信息学与生物医学工程。
+<div align="center"><img src="assets/calli-intro.svg" width="78%" alt="我是 pub.kk，中北大学软件工程本科在读，把软件工程的工程化思维带进生物信息学与生物医学工程" /></div>
 
 做分析的习惯：先把数据处理成可复现流水线，再用**患者层面**统计下结论——96,699 个细胞不等于 96,699 个样本。强信号报、弱信号降级、阴性结果如实说；参数选择留决策记录，统计口径先于结果声明。
 
-> **结论的强度，不超过证据的强度。**
+<div align="center"><img src="assets/calli-principle.svg" width="82%" alt="结论的强度，不超过证据的强度" /></div>
 
 | 96,699 | 16 位患者 | 26 → 16 | 3,858 | 7 项 |
 |:---:|:---:|:---:|:---:|:---:|
@@ -36,7 +36,9 @@
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
 
-**研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
+<div align="center"><img src="assets/calli-lines.svg" width="72%" alt="研究读懂细胞，工程让推理实时，造物把星图做成网站" /></div>
+
+三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
 <div align="center"><img src="assets/title-projects.svg" height="52" alt="项目" /></div>
 
@@ -113,7 +115,7 @@ flowchart LR
 
 <div align="center"><img src="assets/title-faq.svg" height="52" alt="原则与问答" /></div>
 
-> **结论的强度，不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
+<div align="center"><img src="assets/calli-principle.svg" width="82%" alt="结论的强度，不超过证据的强度" /></div> 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
 
 <details>
 <summary><b>💬 几个常被问到的问题（点开）</b></summary>
