@@ -42,7 +42,8 @@
 
 ### 🧬 fushiproj — 肺腺癌单细胞与空间转录组图谱
 
-[![fushiproj](https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true)](https://github.com/2427272221/fushiproj)
+<div align="center"><a href="https://github.com/2427272221/fushiproj"><img src="assets/card-fushiproj.svg" width="86%" alt="fushiproj" /></a></div>
+
 
 基于 **GSE131907 + 10x Visium**，从质控、整合、注释到组成统计、亚群、拟时序、通讯、空间定位的完整链路。核心问题：**肿瘤相对配对正常，免疫构成发生了什么可信偏移？**
 
@@ -70,13 +71,15 @@
 
 ### 🔭 observatory — 《观星台》个人星图
 
-[![observatory](https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=observatory&theme=tokyonight&hide_border=true)](https://github.com/2427272221/observatory)
+<div align="center"><a href="https://github.com/2427272221/observatory"><img src="assets/card-observatory.svg" width="86%" alt="observatory" /></a></div>
+
 
 Astro + Three.js 个人网站：浑天仪星盘、八个微型世界（造物/研究/视觉/影像/声音/文字/生活/远方）、真实月相与节气环，Markdown 内容点亮星位。🌐 [在线访问](https://2427272221.github.io/observatory/)
 
 ### 🎥 endoscope-rt-engine — 内镜实时推理引擎
 
-[![endoscope](https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=endoscope-rt-engine&theme=tokyonight&hide_border=true)](https://github.com/2427272221/endoscope-rt-engine)
+<div align="center"><a href="https://github.com/2427272221/endoscope-rt-engine"><img src="assets/card-endoscope.svg" width="86%" alt="endoscope-rt-engine" /></a></div>
+
 
 内镜视频息肉检测与跨帧追踪：C++20 三线程流水线、无锁 SPSC 覆盖环形缓冲、AVX2 预处理、ONNX Runtime CPU 推理、ByteTrack 追踪、Web 控制台。核心取舍：采集快于推理时，优先画面新鲜度而非无界排队。
 

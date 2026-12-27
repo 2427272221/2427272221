@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="150" viewBox="0 0 860 150">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#161a2e"/><stop offset="1" stop-color="#1a1b27"/></linearGradient></defs>
+<rect width="860" height="150" rx="14" fill="url(#bg)"/>
+<rect width="8" height="150" fill="#2C9CBF"/>
+<circle cx="52" cy="46" r="9" fill="none" stroke="#2C9CBF" stroke-width="3"/>
+<text x="78" y="56" font-family="Verdana,Arial,sans-serif" font-size="30" font-weight="bold" fill="#7aa2f7">fushiproj</text>
+<text x="52" y="96" font-family="Verdana,Arial,sans-serif" font-size="21" fill="#c0caf5">肺腺癌单细胞与空间转录组肿瘤微环境图谱</text>
+<circle cx="60" cy="126" r="7" fill="#2C9CBF"/>
+<text x="78" y="133" font-family="monospace" font-size="17" fill="#9aa5ce">Python · Scanpy + Squidpy · 96,699 cells</text>
+</svg>
