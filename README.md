@@ -36,7 +36,7 @@
 
 <div align="center"><img src="assets/beasts-subtle.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
 
-<div align="center"><sub>阴阳相推，星图自转</sub></div>
+<div align="center"><sub>万兽朝宗，星图自转</sub></div>
 
 <div align="center"><sub>东方青龙 · 角亢氐房心尾箕　|　北方玄武 · 斗牛女虚危室壁　|　西方白虎 · 奎娄胃昴毕觜参　|　南方朱雀 · 井鬼柳星张翼轸</sub></div>
 
@@ -47,7 +47,7 @@
 
 ## ☯ 三条线，一个人
 
-<div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
+<div align="center"><img src="assets/starmap-impasto.svg" width="92%" alt="constellation" /></div>
 
 **研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
