@@ -194,6 +194,10 @@ flowchart LR
 
 <h2 align="center">🗂️ 项目矩阵 · Projects</h2>
 
+<div align="center"><img src="assets/constellation.svg" width="100%" alt="Three projects as a constellation" /></div>
+
+> 三条线，一个人：**研究**把证据做扎实，**造物**把想法做成世界，**工程**把系统做到实时。
+
 <div align="center">
 <a href="https://github.com/2427272221/fushiproj"><img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true" alt="fushiproj" /></a>
 <a href="https://github.com/2427272221/observatory"><img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=observatory&theme=tokyonight&hide_border=true" alt="observatory" /></a>
