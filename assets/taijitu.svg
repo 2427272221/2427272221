@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220" viewBox="0 0 220 220">
+<circle cx="110" cy="110" r="104" fill="#0d1117" stroke="#2C9CBF" stroke-width="1.5" stroke-dasharray="3 6" opacity=".9"/>
+<g><animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="40s" repeatCount="indefinite"/><text x="110" y="22" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☰</text><text x="172" y="48" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☱</text><text x="198" y="110" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☲</text><text x="172" y="172" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☳</text><text x="110" y="198" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☴</text><text x="48" y="172" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☵</text><text x="22" y="110" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☶</text><text x="48" y="48" text-anchor="middle" dominant-baseline="middle" font-size="24" fill="#2C9CBF">☷</text></g>
+<g><animateTransform attributeName="transform" type="rotate" from="360 110 110" to="0 110 110" dur="18s" repeatCount="indefinite"/>
+<path d="M110 42 a68 68 0 0 1 0 136 a34 34 0 0 1 0-68 a34 34 0 0 0 0-68z" fill="#e6edf3"/>
+<path d="M110 42 a68 68 0 0 0 0 136 a34 34 0 0 0 0-68 a34 34 0 0 1 0-68z" fill="#161a2e"/>
+<circle cx="110" cy="76" r="10" fill="#161a2e"/><circle cx="110" cy="144" r="10" fill="#e6edf3"/>
+<circle cx="110" cy="110" r="68" fill="none" stroke="#2C9CBF" stroke-width="1.5"/>
+</g></svg>

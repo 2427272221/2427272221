@@ -32,6 +32,14 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
+<div align="center">
+
+<img src="assets/taijitu.svg" width="150" alt="太极八卦" />
+
+<sub>阴阳相推，星图自转 · ☰☱☲☳☴☵☶☷</sub>
+
+</div>
+
 ## 三条线，一个人
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
@@ -212,6 +220,8 @@ flowchart LR
 对单细胞、空间组学或数据分析合作感兴趣，欢迎 [邮件联系](mailto:fangkangkang680@gmail.com)。
 
 *Every minute counts.*
+
+<sub>木 · 火 · 土 · 金 · 水 —— 五行流转，生生不息</sub>
 
 </div>
 
