@@ -32,7 +32,7 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-<div align="center"><img src="assets/armillary-rotating.svg" width="72%" alt="浑天仪 · 太极星图" /></div>
+<div align="center"><img src="assets/armillary-full.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
 
 <div align="center"><sub>阴阳相推，星图自转</sub></div>
 
@@ -205,10 +205,6 @@ flowchart LR
 - [ ] TLS 成熟度分级与巨噬亚群功能状态拆分
 - [ ] 蛋白质语言模型变异效应评估小模块
 - [ ] 观星台内容点亮：八个世界逐个填入真实作品
-
-<div align="center"><img src="assets/beasts.svg" width="100%" alt="四神兽 · 青龙白虎朱雀玄武" /></div>
-
-<div align="center"><sub>左青龙 · 右白虎 · 前朱雀 · 后玄武</sub></div>
 
 ## 近期动态
 
