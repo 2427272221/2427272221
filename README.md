@@ -2,9 +2,9 @@
 
 <div align="center">
 
-# pub.kk
+<img src="assets/hero.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
 
-**软件工程 × 生物信息学**
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
 单细胞与空间转录组 · 癌症基因组学 · 实时推理系统 · 创意前端
 
@@ -44,6 +44,17 @@
 <br/><sub>16 大类注释 UMAP · 96,699 个细胞的真实图谱</sub>
 </div>
 
+<table>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_marker_dotplot.png" width="100%" alt="Marker dotplot"/><br/><sub>标记基因点图</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/08_tnk_umap_uncorrected_r0p8.png" width="100%" alt="T/NK UMAP"/><br/><sub>T/NK 亚聚类</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/10_sender_receiver.png" width="100%" alt="Communication"/><br/><sub>细胞通讯概览</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/11_focus_regions.png" width="100%" alt="Spatial regions"/><br/><sub>空间重点区域</sub></td>
+</tr>
+</table>
+
 ### 🔭 [observatory 观星台](https://github.com/2427272221/observatory) · [在线访问](https://2427272221.github.io/observatory/)
 
 个人星图网站（Astro + Three.js）：八个微型世界——造物、研究、视觉、影像、声音、文字、生活、远方；浑天仪星盘、真实月相与节气环，Markdown 内容点亮星位。
@@ -64,6 +75,8 @@
 ## 技术栈
 
 **分析** Scanpy / AnnData / Squidpy · pandas / NumPy / scikit-learn · Matplotlib
+<div align="center"><img src="https://skillicons.dev/icons?i=py,cpp,ts,astro,threejs,git,github,linux,vscode&theme=dark" alt="tech stack" /></div>
+
 **工程** Python · C++20 · TypeScript / Astro / Three.js · ONNX Runtime · Git / WSL2 / Micromamba
 
 ## 近期动态
