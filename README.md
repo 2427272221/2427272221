@@ -30,6 +30,12 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
+## 三条线，一个人
+
+<div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
+
+**研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
+
 ## 项目
 
 ### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
@@ -40,6 +46,18 @@
 - **三方同向复现**：GSE154826（23 对，22/23 同向）+ TCGA-LUAD（509 例）支持 Treg ↑ / NK·细胞毒 ↓ / B ↑
 - **阴性结果保留**：拟时序不支持单一效应→耗竭轨迹；Treg 空间邻近控制深度后相关 −0.005，不成立
 - 基础模型基准（Geneformer 嵌入）、五幕证据叙事交互图谱已上线
+
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#161a2e','primaryTextColor':'#c0caf5','primaryBorderColor':'#2C9CBF','lineColor':'#7aa2f7'}}}%%
+flowchart LR
+    A["GSE131907<br/>100,217 cells"] --> B["QC · Harmony · Leiden<br/>96,699 · 26 clusters"]
+    B --> C["16 types<br/>patient-level CLR"]
+    C --> D["7 robust changes"]
+    C --> E["T/NK · LIANA · Visium"]
+    D --> F["Replication<br/>GSE154826 + TCGA"]
+    E --> F
+    F --> G["Interactive Atlas"]
+```
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_annotation_umap.png" width="72%" alt="16 major cell types UMAP" />
@@ -80,14 +98,40 @@
 
 ## 技术栈
 
-**分析** Scanpy / AnnData / Squidpy · pandas / NumPy / scikit-learn · Matplotlib
-<div align="center"><img src="assets/orbit.svg" width="78%" alt="tech orbit" /></div>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Scanpy](https://img.shields.io/badge/Scanpy-2C9CBF?style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square)
 
+**分析** Scanpy / AnnData / Squidpy · pandas / NumPy / scikit-learn · Matplotlib
 <div align="center"><img src="https://skillicons.dev/icons?i=py,cpp,ts,astro,threejs,git,github,linux,vscode&theme=dark" alt="tech stack" /></div>
 
 **工程** Python · C++20 · TypeScript / Astro / Three.js · ONNX Runtime · Git / WSL2 / Micromamba
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
+## 原则与问答
+
+> **结论的强度，不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
+
+<details>
+<summary><b>💬 几个常被问到的问题（点开）</b></summary>
+
+**为什么统计以患者为单位？** 96,699 个细胞来自 16 位患者，细胞不独立。拿细胞数当样本量会刷出虚假显著——伪重复是单细胞组成分析最常见的坑。
+
+**为什么阴性结果也写？** 拟时序不支持教科书轨迹、Treg 空间邻近不成立，同样是信息。只报阳性的项目经不起追问。
+
+**空间部分为什么标探索性？** 切片是肺鳞癌、参考是肺腺癌，跨组织学类型结论必须降级；B 谱系聚集区是其中最扎实的一项。
+
+**能复现吗？** 环境版本锁定、参数决策留痕、关键结论有独立复算脚本；原始数据公开，可从 GEO 与 10x 重新获取。
+
+</details>
+
+## 我能做什么
+
+| 🧬 生物医学数据分析 | 📈 通用数据处理 | 💻 软件开发 |
+|---|---|---|
+| 单细胞 / 空间转录组全流程 | 数据清洗与质量检查 | Python 自动化与脚本工具 |
+| 细胞注释、组成与亚群分析 | CSV / Excel / 表格分析 | C++ 程序设计 |
+| 通讯推断与空间定位 | 统计检验与效应量报告 | 可复现流水线与版本管理 |
+| 学术图表与分析报告 | 可视化与数据报告 | 交互式数据探索工具 |
 
 ## 近期动态
 
