@@ -34,13 +34,13 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-<div align="center"><img src="assets/beasts-bagua.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
+<div align="center"><img src="assets/beasts-hd.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
 
 <div align="center"><sub>万兽朝宗，星图自转</sub></div>
 
-<div align="center"><sub>东方青龙 · 角亢氐房心尾箕　|　北方玄武 · 斗牛女虚危室壁　|　西方白虎 · 奎娄胃昴毕觜参　|　南方朱雀 · 井鬼柳星张翼轸</sub></div>
+<div align="center"><sub>东方青龙 · 北方玄武 · 西方白虎 · 南方朱雀</sub></div>
 
-<div align="center"><sub>立春 雨水 惊蛰 春分 清明 谷雨 · 立夏 小满 芒种 夏至 小暑 大暑 · 立秋 处暑 白露 秋分 寒露 霜降 · 立冬 小雪 大雪 冬至 小寒 大寒</sub></div>
+<div align="center"><sub>二十八宿环列 · 二十四节气流转</sub></div>
 
 > 夜观天象，昼读细胞。星图与图谱，原是一回事——
 > 都是在噪声里，找不肯熄灭的光。
@@ -52,8 +52,6 @@
 **研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
 ## ☰ 乾 · 项目
-
-<sub>🔵🟣🟢</sub>
 
 ### ☰ 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
 
@@ -150,8 +148,6 @@ flowchart LR
 
 ## ☲ 离 · 研究兴趣
 
-<sub>🔴🟠🟡</sub>
-
 | 方向 | 关心的问题 |
 |---|---|
 | 单细胞转录组 | 肿瘤微环境中哪些细胞状态真正偏移？混合簇与稀有群如何识别验证？ |
@@ -162,8 +158,6 @@ flowchart LR
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
 ## ☱ 兑 · 技术栈
-
-<sub>🟢🔵🟣</sub>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Scanpy](https://img.shields.io/badge/Scanpy-2C9CBF?style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square)
 
@@ -218,8 +212,6 @@ flowchart LR
 - [ ] 观星台内容点亮：八个世界逐个填入真实作品
 
 ## ☵ 坎 · 近期动态
-
-<sub>🟣🔵🔴</sub>
 
 - **2026-12-27** 交互图谱五幕叙事上线；观星台与内镜引擎公开
 - **2026-12-26** Geneformer 嵌入基准完成；跨队列复现定版
