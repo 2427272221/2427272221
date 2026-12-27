@@ -8,6 +8,8 @@
 
 单细胞与空间转录组 · 癌症基因组学 · 实时推理系统 · 创意前端
 
+<sub>卷首螺旋 · 卷中星图 · 卷尾钤印</sub>
+
 [![Email](https://img.shields.io/badge/Email-fangkangkang680%40gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:fangkangkang680@gmail.com)
 [![Atlas](https://img.shields.io/badge/交互图谱-Live-2C9CBF?style=flat-square)](https://2427272221.github.io/fushiproj/)
 [![Observatory](https://img.shields.io/badge/观星台-Live-6A5ACD?style=flat-square)](https://2427272221.github.io/observatory/)
@@ -53,7 +55,7 @@
 
 <sub>🔵🟣🟢</sub>
 
-### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
+### ☰ 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
 
 肺腺癌单细胞与空间转录组肿瘤微环境图谱。GSE131907 + 10x Visium，从质控、Harmony 整合、Leiden 聚类注释，到患者配对 CLR 组成统计、T/NK 亚群、拟时序、LIANA 通讯与空间解卷积的完整链路。
 
@@ -134,11 +136,11 @@ flowchart LR
 | 交互图谱 | 五幕证据叙事 + 四视图探索器 | ✅ |
 | 基础模型 | Geneformer 嵌入基准 | ✅ |
 
-### 🔭 [observatory 观星台](https://github.com/2427272221/observatory) · [在线访问](https://2427272221.github.io/observatory/)
+### ☯ 🔭 [observatory 观星台](https://github.com/2427272221/observatory) · [在线访问](https://2427272221.github.io/observatory/)
 
 个人星图网站（Astro + Three.js）：八个微型世界——造物、研究、视觉、影像、声音、文字、生活、远方；浑天仪星盘、真实月相与节气环，Markdown 内容点亮星位。
 
-### 🎥 [endoscope-rt-engine](https://github.com/2427272221/endoscope-rt-engine)
+### ☲ 🎥 [endoscope-rt-engine](https://github.com/2427272221/endoscope-rt-engine)
 
 内镜视频实时息肉检测与追踪：C++20 三线程流水线、无锁 SPSC 覆盖环、AVX2 预处理、ONNX Runtime CPU 推理、ByteTrack 风格追踪、FastAPI/WebSocket 控制台。工程实践项目，非医疗器械。
 
