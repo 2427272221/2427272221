@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
+<img src="assets/hero-anim.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
@@ -13,6 +13,8 @@
 [![Observatory](https://img.shields.io/badge/观星台-Live-6A5ACD?style=flat-square)](https://2427272221.github.io/observatory/)
 
 *道阻且长，行则将至。*
+
+![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&color=2C9CBF&label=fushiproj) ![observatory last commit](https://img.shields.io/github/last-commit/2427272221/observatory?style=flat-square&color=6A5ACD&label=observatory) ![endoscope last commit](https://img.shields.io/github/last-commit/2427272221/endoscope-rt-engine?style=flat-square&color=9ece6a&label=endoscope)
 
 </div>
 
@@ -84,6 +86,8 @@ flowchart LR
 内镜视频实时息肉检测与追踪：C++20 三线程流水线、无锁 SPSC 覆盖环、AVX2 预处理、ONNX Runtime CPU 推理、ByteTrack 风格追踪、FastAPI/WebSocket 控制台。工程实践项目，非医疗器械。
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
+![scRNA-seq](https://img.shields.io/badge/scRNA--seq-2C9CBF?style=for-the-badge) ![Spatial](https://img.shields.io/badge/Spatial_Transcriptomics-6A5ACD?style=for-the-badge) ![TME](https://img.shields.io/badge/Tumor_Microenvironment-f7768e?style=for-the-badge) ![Harmony](https://img.shields.io/badge/Harmony-9ece6a?style=for-the-badge) ![LIANA](https://img.shields.io/badge/LIANA-e0af68?style=for-the-badge) ![Geneformer](https://img.shields.io/badge/Geneformer-bb9af7?style=for-the-badge)
 
 ## 研究兴趣
 
