@@ -52,6 +52,18 @@
 - **阴性结果保留**：拟时序不支持单一耗竭轨迹；Treg 空间邻近控制深度后不成立
 - 🌐 [交互图谱：五幕证据叙事 + 四视图探索器](https://2427272221.github.io/fushiproj/) · [notebooks](https://github.com/2427272221/fushiproj/tree/main/notebooks) · [决策记录](https://github.com/2427272221/fushiproj/tree/main/notes) · [结果](https://github.com/2427272221/fushiproj/tree/main/results)
 
+```mermaid
+%%{init: {'theme':'dark','themeVariables':{'primaryColor':'#1a1b27','primaryTextColor':'#c0caf5','primaryBorderColor':'#2C9CBF','lineColor':'#7aa2f7'}}}%%
+flowchart LR
+    A["GSE131907<br/>100,217 cells"] --> B["QC · Harmony · Leiden<br/>96,699 cells · 26 clusters"]
+    B --> C["16 types<br/>CLR paired test"]
+    C --> D["7 robust changes"]
+    C --> E["T/NK · LIANA · Visium"]
+    D --> F["Replication<br/>GSE154826 + TCGA"]
+    E --> F
+    F --> G["Interactive Atlas<br/>five-act narrative"]
+```
+
 <div align="center">
 <img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_annotation_umap.png" width="62%" alt="16 major cell types UMAP" />
 <br/><sub>16 大类注释 UMAP · 96,699 个细胞的真实图谱</sub>
@@ -68,6 +80,17 @@
 - 阶段：质控 ✅ 整合聚类 ✅ 注释 ✅ 组成 ✅ 亚群 ✅ 通讯 ✅ 空间 ✅ 整合报告 ✅ 复现 ✅ 图谱 UI ✅ Geneformer 基准 ✅
 
 </details>
+
+<table>
+<tr>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_marker_dotplot.png" width="100%" alt="Marker dotplot"/><br/><sub>标记基因点图</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/08_tnk_umap_uncorrected_r0p8.png" width="100%" alt="T/NK UMAP"/><br/><sub>T/NK 亚聚类</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/10_sender_receiver.png" width="100%" alt="Communication"/><br/><sub>细胞通讯概览</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/11_focus_regions.png" width="100%" alt="Spatial regions"/><br/><sub>空间重点区域</sub></td>
+</tr>
+</table>
 
 ### 🔭 observatory — 《观星台》个人星图
 
