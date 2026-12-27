@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="90" viewBox="0 0 520 90">
+<line x1="40" y1="45" x2="480" y2="45" stroke="#2C9CBF" stroke-width="1" stroke-dasharray="2 6" opacity=".6"/>
+<g font-family="serif" font-size="26" text-anchor="middle">
+<g><circle cx="70" cy="45" r="24" fill="#0d1117" stroke="#9ece6a" stroke-width="2"><animate attributeName="r" values="22;26;22" dur="3s" repeatCount="indefinite"/></circle><text x="70" y="54" fill="#9ece6a">木</text></g>
+<g><circle cx="165" cy="45" r="24" fill="#0d1117" stroke="#f7768e" stroke-width="2"><animate attributeName="r" values="22;26;22" dur="3s" begin="-0.6s" repeatCount="indefinite"/></circle><text x="165" y="54" fill="#f7768e">火</text></g>
+<g><circle cx="260" cy="45" r="24" fill="#0d1117" stroke="#e0af68" stroke-width="2"><animate attributeName="r" values="22;26;22" dur="3s" begin="-1.2s" repeatCount="indefinite"/></circle><text x="260" y="54" fill="#e0af68">土</text></g>
+<g><circle cx="355" cy="45" r="24" fill="#0d1117" stroke="#e6edf3" stroke-width="2"><animate attributeName="r" values="22;26;22" dur="3s" begin="-1.8s" repeatCount="indefinite"/></circle><text x="355" y="54" fill="#e6edf3">金</text></g>
+<g><circle cx="450" cy="45" r="24" fill="#0d1117" stroke="#2C9CBF" stroke-width="2"><animate attributeName="r" values="22;26;22" dur="3s" begin="-2.4s" repeatCount="indefinite"/></circle><text x="450" y="54" fill="#2C9CBF">水</text></g>
+</g></svg>

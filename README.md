@@ -36,6 +36,10 @@
 
 <div align="center"><sub>阴阳相推，星图自转</sub></div>
 
+<div align="center"><sub>东方青龙 · 角亢氐房心尾箕　|　北方玄武 · 斗牛女虚危室壁　|　西方白虎 · 奎娄胃昴毕觜参　|　南方朱雀 · 井鬼柳星张翼轸</sub></div>
+
+<div align="center"><sub>立春 雨水 惊蛰 春分 清明 谷雨 · 立夏 小满 芒种 夏至 小暑 大暑 · 立秋 处暑 白露 秋分 寒露 霜降 · 立冬 小雪 大雪 冬至 小寒 大寒</sub></div>
+
 ## 三条线，一个人
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
@@ -217,7 +221,9 @@ flowchart LR
 
 *Every minute counts.*
 
-<sub>木 · 火 · 土 · 金 · 水 —— 五行流转，生生不息</sub>
+<img src="assets/wuxing.svg" width="420" alt="五行" />
+
+<sub>五行流转，生生不息</sub>
 
 </div>
 
