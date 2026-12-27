@@ -10,6 +10,7 @@
 
 [![Email](https://img.shields.io/badge/Email-fangkangkang680%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fangkangkang680@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-2427272221-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/2427272221)
+[![Observatory](https://img.shields.io/badge/%E8%A7%82%E6%98%9F%E5%8F%B0-2427272221.github.io%2Fobservatory-6A5ACD?style=for-the-badge)](https://2427272221.github.io/observatory/)
 ![Focus](https://img.shields.io/badge/Focus-Biomedical%20Data%20Science-2C9CBF?style=for-the-badge)
 
 [![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&logo=github&label=fushiproj&color=6A5ACD)](https://github.com/2427272221/fushiproj)
@@ -33,7 +34,7 @@
 
 | 🔭 当前专注 | 🌱 正在学习 | 🧭 下一步 | 📫 联系我 |
 |:---:|:---:|:---:|:---:|
-| 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | TCGA 互证已完成<br/>基础模型表征对比 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
+| 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | 跨队列复现 · TCGA 互证<br/>交互式图谱浏览器 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
 
 ```bash
 $ whoami
@@ -104,6 +105,7 @@ Every minute counts.
 ![Clusters](https://img.shields.io/badge/Clusters-26%20%E2%86%92%2016%20types-2C9CBF?style=flat-square)
 ![Spots](https://img.shields.io/badge/Visium%20Spots-3%2C858-2C9CBF?style=flat-square)
 ![Stack](https://img.shields.io/badge/Scanpy%20%2B%20Squidpy-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+[![Atlas Live](https://img.shields.io/badge/%E4%BA%A4%E4%BA%92%E5%9B%BE%E8%B0%B1-Live-9ece6a?style=flat-square)](https://2427272221.github.io/fushiproj/)
 
 </div>
 
@@ -146,10 +148,8 @@ flowchart LR
 - **T/NK 亚群**：原混合簇被干净拆分——76.10% 进入两个 NK 簇、11.15% 为细胞毒 T（含 γδ 成分）。淋巴细胞内部两个 NK 分支与细胞毒 T 均下降、Treg 上升，**10/10 位患者同向**；另发现带耗竭倾向的 Trm 样 CD8 升高，及一个 ILC 样稀有群候选。
 - **拟时序（阴性结果）**：数据不支持单一的「效应 → 耗竭」轨迹，该轴更像细胞毒成熟梯度——不硬凑教科书故事。
 - **细胞通讯**：LIANA 检出巨噬 → Treg 的 IL10、巨噬 → CD8 的 CXCL9/10–CXCR3 与 CD274–PDCD1、巨噬 → 内皮的 VEGF 等潜在互作表达证据；TGFB 与 CCL5–CCR5 未过表达门槛，同样报告。
+- **三方同向复现**：独立队列 GSE154826（23 对，22/23 同向）与 TCGA-LUAD（509 例）均支持 Treg ↑ / NK·细胞毒 ↓ / B 谱系 ↑ 方向；bulk 签名不能拆分 NK 与细胞毒 T，三方一致支持方向，不等于因果。
 - **空间定位**：B 谱系聚集区是空间层最扎实的发现；Treg–肿瘤上皮邻域相关在控制测序深度后降至 −0.005，**不支持**空间邻近结论。切片为肺鳞癌、参考为肺腺癌，空间部分定位为探索性分析。
-- **TLS 深挖**：142-spot B 谱系聚集区经标记组合判读为未成熟 TLS 候选；CXCL13 信号主模型 q=0.0665、全模型 q=0.0255，方向与幅度分开报告，不夸大为成熟 TLS。
-- **跨队列复现**：独立队列 GSE154826（23 对配对）复现三条核心结论——Treg 相对升高、NK 相对降低、B 谱系相对升高，三项 q<0.05、患者同向率 95.7%（四分类 CLR 口径，ΔCLR 绝对值不与主项目 16 大类口径直接比）。
-- **变异功能打分**：ESM2 150M 对 TCGA-LUAD 错义位点打分，驱动热点显著低于长基因乘客对照（q=3.02×10⁻⁵）；但热点与同基因非热点无差异（q=0.956）——模型识别的是基因层进化约束，不是位点层驱动性，如实报告。
 
 <details>
 <summary><b>🧪 方法严谨性（点开看我怎么防自己骗自己）</b></summary>
@@ -176,14 +176,10 @@ flowchart LR
 | 亚群与状态 | T/NK 亚聚类、CD8 拟时序 | ✅ |
 | 细胞通讯 | LIANA 潜在互作筛选 | ✅ |
 | 空间分析 | Visium 解卷积、TLS 候选区 | ✅ |
-| 整合报告 | 全链路结论与边界汇总 | ✅ |
-| TLS 深挖 | 142-spot 聚集区成熟度判读 | ✅ |
-| 跨队列复现 | GSE154826，23 对配对验证核心结论 | ✅ |
-| ESM 变异打分 | TCGA-LUAD 错义位点功能评估 | ✅ |
-| 巨噬亚群与敏感性 | 功能状态拆分、Harmony 基准、参数敏感性 | ✅ |
-| TCGA 互证 | bulk 签名、突变-微环境关联、生存 | ✅ |
-| 交互图谱 UI | [在线图谱](https://2427272221.github.io/fushiproj/) 四视图 | ✅ |
-
+| 整合报告 | 全链路结论与边界汇总（任务 12） | ✅ |
+| 跨队列复现 | GSE154826 23 对 + TCGA-LUAD 509 例三方同向 | ✅ |
+| 交互图谱 UI | [五幕证据叙事 + 四视图探索器，已上线](https://2427272221.github.io/fushiproj/) | ✅ |
+| 基础模型 | Geneformer 嵌入基准（任务 19） | ✅ |
 
 #### 🧭 仓库导航
 
@@ -195,6 +191,14 @@ flowchart LR
 | [⚙️ scripts](https://github.com/2427272221/fushiproj/tree/main/scripts) | 环境验证与独立复算脚本 |
 
 <div align="center"><img src="assets/divider.svg" width="100%" alt="divider" /></div>
+
+<h2 align="center">🗂️ 项目矩阵 · Projects</h2>
+
+| 项目 | 做什么 | 亮点 |
+|---|---|---|
+| 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/) | 肺腺癌单细胞 + 空间转录组图谱 | 96,699 细胞、7 项稳健变化、三方同向复现、五幕证据叙事 |
+| 🔭 [observatory 观星台](https://github.com/2427272221/observatory) · [在线访问](https://2427272221.github.io/observatory/) | 个人星图网站（Astro + Three.js） | 八个微型世界、浑天仪星盘、真实月相与节气环、Markdown 点亮星位 |
+| 🎥 [endoscope-rt-engine](https://github.com/2427272221/endoscope-rt-engine) | 内镜视频实时息肉检测与追踪 | C++20 三线程流水线、无锁 SPSC 覆盖环、AVX2 预处理、ByteTrack 追踪、Web 控制台 |
 
 <h2 align="center">🛠️ 我能做什么 · What I Do</h2>
 
@@ -232,6 +236,10 @@ flowchart LR
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![WSL2](https://img.shields.io/badge/WSL2-0078D4?style=flat-square&logo=windows&logoColor=white)
 ![Micromamba](https://img.shields.io/badge/Micromamba-8A2BE2?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![ONNX Runtime](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square)
 
 </div>
 
@@ -276,11 +284,13 @@ Visium 切片是肺鳞癌，单细胞参考是肺腺癌。跨组织学类型的�
 - [x] 单细胞图谱：质控 → 注释 → 组成 → 亚群 → 通讯
 - [x] 空间转录组：解卷积与 TLS 候选区域定位
 - [x] 整合报告与答辩摘要定版
-- [x] 跨队列复现三条核心结论（Treg ↑ / NK ↓ / B 谱系 ↑）
+- [x] 跨队列复现三条核心结论（GSE154826 + TCGA 三方同向）
 - [x] TCGA bulk 数据互证：签名丰度、生存与突变负荷关联
-- [x] TLS 成熟度分级与巨噬亚群功能状态拆分
-- [x] 交互式单细胞图谱浏览器（UMAP / 基因查询 / 空间视图）
-- [x] 蛋白质语言模型变异效应评估小模块
+- [ ] TLS 成熟度分级与巨噬亚群功能状态拆分
+- [x] 交互式单细胞图谱浏览器（五幕叙事 + 四视图，已上线）
+- [x] 个人星图网站《观星台》上线
+- [x] 内镜实时推理引擎 C++20 原生流水线
+- [ ] 蛋白质语言模型变异效应评估小模块
 
 ---
 
