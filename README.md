@@ -34,7 +34,7 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-<div align="center"><img src="assets/beasts-subtle.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
+<div align="center"><img src="assets/beasts-bagua.svg" width="100%" alt="浑天仪 · 四神兽星图" /></div>
 
 <div align="center"><sub>万兽朝宗，星图自转</sub></div>
 
