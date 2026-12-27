@@ -206,6 +206,10 @@ flowchart LR
 - [ ] 蛋白质语言模型变异效应评估小模块
 - [ ] 观星台内容点亮：八个世界逐个填入真实作品
 
+<div align="center"><img src="assets/beasts.svg" width="100%" alt="四神兽 · 青龙白虎朱雀玄武" /></div>
+
+<div align="center"><sub>左青龙 · 右白虎 · 前朱雀 · 后玄武</sub></div>
+
 ## 近期动态
 
 - **2026-12-27** 交互图谱五幕叙事上线；观星台与内镜引擎公开
