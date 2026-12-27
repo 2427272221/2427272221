@@ -34,7 +34,7 @@
 
 | 🔭 当前专注 | 🌱 正在学习 | 🧭 下一步 | 📫 联系我 |
 |:---:|:---:|:---:|:---:|
-| 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | 跨队列复现 · TCGA 互证<br/>交互式图谱浏览器 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
+| 肺腺癌单细胞 + 空间转录组<br/>肿瘤微环境图谱 | 癌症基因组学<br/>空间组学方法 · 生物医学 ML | 图谱叙事打磨 · 观星台内容<br/>复试知识体系 | [fangkangkang680@gmail.com](mailto:fangkangkang680@gmail.com) |
 
 ```bash
 $ whoami
@@ -194,6 +194,12 @@ flowchart LR
 
 <h2 align="center">🗂️ 项目矩阵 · Projects</h2>
 
+<div align="center">
+<a href="https://github.com/2427272221/fushiproj"><img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=fushiproj&theme=tokyonight&hide_border=true" alt="fushiproj" /></a>
+<a href="https://github.com/2427272221/observatory"><img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=observatory&theme=tokyonight&hide_border=true" alt="observatory" /></a>
+<a href="https://github.com/2427272221/endoscope-rt-engine"><img src="https://github-readme-stats.vercel.app/api/pin/?username=2427272221&repo=endoscope-rt-engine&theme=tokyonight&hide_border=true" alt="endoscope" /></a>
+</div>
+
 | 项目 | 做什么 | 亮点 |
 |---|---|---|
 | 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/) | 肺腺癌单细胞 + 空间转录组图谱 | 96,699 细胞、7 项稳健变化、三方同向复现、五幕证据叙事 |
@@ -213,7 +219,7 @@ flowchart LR
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,cpp,git,github,linux,vscode&perline=6" alt="core stack" />
+<img src="https://skillicons.dev/icons?i=py,cpp,ts,astro,threejs,git,github,linux,vscode&perline=9" alt="core stack" />
 
 <br/><br/>
 
@@ -278,6 +284,15 @@ Visium 切片是肺鳞癌，单细胞参考是肺腺癌。跨组织学类型的�
 - **数据分析合作**：单细胞 / 空间转录组分析、通用数据清洗与统计报告，交付带决策记录与可复现代码
 - **学术交流**：肿瘤免疫微环境、空间组学方法、生物医学机器学习，欢迎邮件讨论
 - **反馈**：项目方法或结论有疑问，欢迎在 [fushiproj Issues](https://github.com/2427272221/fushiproj/issues) 提问，我会按证据强度回复
+
+<h2 align="center">🕰️ 近期动态 · Timeline</h2>
+
+| 时间 | 事件 |
+|---|---|
+| 2026-12-27 | 🔭 《观星台》个人星图上线 GitHub Pages；图谱五幕证据叙事上线 |
+| 2026-12-26 | 🧬 跨队列复现 + TCGA 互证三方同向；Geneformer 嵌入基准；交互图谱发布 |
+| 2026-12-25 | 🎥 内镜引擎 C++20 原生流水线接入 Web 控制台；GitHub 主页重构 |
+| 2026-12-22 | 🌱 fushiproj 立项：单细胞 + 空间转录组肿瘤微环境图谱 |
 
 <h2 align="center">🚀 路线图 · Roadmap</h2>
 
