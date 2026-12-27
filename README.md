@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
+<img src="assets/banner.svg?v=3" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
@@ -44,7 +44,7 @@ const pubkk = {
 
 ## 🗂️ 项目 · Projects
 
-<div align="center"><img src="assets/constellation.svg" width="100%" alt="Three projects as a constellation" /></div>
+<div align="center"><img src="assets/constellation.svg?v=2" width="100%" alt="Three projects as a constellation" /></div>
 
 > 三条线，一个人：**研究**把证据做扎实，**造物**把想法做成世界，**工程**把系统做到实时。
 
