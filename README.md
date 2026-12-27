@@ -40,13 +40,15 @@
 
 <div align="center"><sub>立春 雨水 惊蛰 春分 清明 谷雨 · 立夏 小满 芒种 夏至 小暑 大暑 · 立秋 处暑 白露 秋分 寒露 霜降 · 立冬 小雪 大雪 冬至 小寒 大寒</sub></div>
 
-## 三条线，一个人
+## ☯ 三条线，一个人
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
 
 **研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
-## 项目 <sub>☰ 乾</sub>
+## ☰ 乾 · 项目
+
+<sub>🔵🟣🟢</sub>
 
 ### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
 
@@ -141,7 +143,9 @@ flowchart LR
 
 ![scRNA-seq](https://img.shields.io/badge/scRNA--seq-2C9CBF?style=for-the-badge) ![Spatial](https://img.shields.io/badge/Spatial_Transcriptomics-6A5ACD?style=for-the-badge) ![TME](https://img.shields.io/badge/Tumor_Microenvironment-f7768e?style=for-the-badge) ![Harmony](https://img.shields.io/badge/Harmony-9ece6a?style=for-the-badge) ![LIANA](https://img.shields.io/badge/LIANA-e0af68?style=for-the-badge) ![Geneformer](https://img.shields.io/badge/Geneformer-bb9af7?style=for-the-badge)
 
-## 研究兴趣 <sub>☲ 离</sub>
+## ☲ 离 · 研究兴趣
+
+<sub>🔴🟠🟡</sub>
 
 | 方向 | 关心的问题 |
 |---|---|
@@ -152,7 +156,9 @@ flowchart LR
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-## 技术栈 <sub>☱ 兑</sub>
+## ☱ 兑 · 技术栈
+
+<sub>🟢🔵🟣</sub>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Scanpy](https://img.shields.io/badge/Scanpy-2C9CBF?style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square)
 
@@ -206,7 +212,9 @@ flowchart LR
 - [ ] 蛋白质语言模型变异效应评估小模块
 - [ ] 观星台内容点亮：八个世界逐个填入真实作品
 
-## 近期动态 <sub>☵ 坎</sub>
+## ☵ 坎 · 近期动态
+
+<sub>🟣🔵🔴</sub>
 
 - **2026-12-27** 交互图谱五幕叙事上线；观星台与内镜引擎公开
 - **2026-12-26** Geneformer 嵌入基准完成；跨队列复现定版
