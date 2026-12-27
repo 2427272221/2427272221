@@ -46,6 +46,8 @@
 
 **研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
+<div align="right"><img src="assets/beast-dragon.svg" width="110" alt="青龙 · 东方" /></div>
+
 ## 项目
 
 ### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
@@ -141,6 +143,8 @@ flowchart LR
 
 ![scRNA-seq](https://img.shields.io/badge/scRNA--seq-2C9CBF?style=for-the-badge) ![Spatial](https://img.shields.io/badge/Spatial_Transcriptomics-6A5ACD?style=for-the-badge) ![TME](https://img.shields.io/badge/Tumor_Microenvironment-f7768e?style=for-the-badge) ![Harmony](https://img.shields.io/badge/Harmony-9ece6a?style=for-the-badge) ![LIANA](https://img.shields.io/badge/LIANA-e0af68?style=for-the-badge) ![Geneformer](https://img.shields.io/badge/Geneformer-bb9af7?style=for-the-badge)
 
+<div align="right"><img src="assets/beast-bird.svg" width="110" alt="朱雀 · 南方" /></div>
+
 ## 研究兴趣
 
 | 方向 | 关心的问题 |
@@ -151,6 +155,8 @@ flowchart LR
 | 生物医学 ML | 蛋白质语言模型与图谱交互工具如何服务生物学问题？ |
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
+
+<div align="right"><img src="assets/beast-tiger.svg" width="110" alt="白虎 · 西方" /></div>
 
 ## 技术栈
 
@@ -205,6 +211,8 @@ flowchart LR
 - [ ] TLS 成熟度分级与巨噬亚群功能状态拆分
 - [ ] 蛋白质语言模型变异效应评估小模块
 - [ ] 观星台内容点亮：八个世界逐个填入真实作品
+
+<div align="right"><img src="assets/beast-tortoise.svg" width="110" alt="玄武 · 北方" /></div>
 
 ## 近期动态
 
