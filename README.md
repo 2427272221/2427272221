@@ -4,7 +4,7 @@
 
 <img src="assets/hero-rotating.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
 
 单细胞与空间转录组 · 癌症基因组学 · 实时推理系统 · 创意前端
 
@@ -12,7 +12,7 @@
 [![Atlas](https://img.shields.io/badge/交互图谱-Live-2C9CBF?style=flat-square)](https://2427272221.github.io/fushiproj/)
 [![Observatory](https://img.shields.io/badge/观星台-Live-6A5ACD?style=flat-square)](https://2427272221.github.io/observatory/)
 
-*道阻且长，行则将至。*
+<img src="assets/title-motto.svg" height="46" alt="道阻且长，行则将至" />
 
 ![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&color=2C9CBF&label=fushiproj) ![observatory last commit](https://img.shields.io/github/last-commit/2427272221/observatory?style=flat-square&color=6A5ACD&label=observatory) ![endoscope last commit](https://img.shields.io/github/last-commit/2427272221/endoscope-rt-engine?style=flat-square&color=9ece6a&label=endoscope)
 
@@ -32,13 +32,13 @@
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-## 三条线，一个人
+<div align="center"><img src="assets/title-lines.svg" height="52" alt="三条线，一个人" /></div>
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
 
 **研究**读懂细胞，**工程**让推理实时，**造物**把星图做成网站——三条线共用同一套方法：可复现、留痕、结论不超过证据。
 
-## 项目
+<div align="center"><img src="assets/title-projects.svg" height="52" alt="项目" /></div>
 
 ### 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
 
@@ -89,7 +89,7 @@ flowchart LR
 
 ![scRNA-seq](https://img.shields.io/badge/scRNA--seq-2C9CBF?style=for-the-badge) ![Spatial](https://img.shields.io/badge/Spatial_Transcriptomics-6A5ACD?style=for-the-badge) ![TME](https://img.shields.io/badge/Tumor_Microenvironment-f7768e?style=for-the-badge) ![Harmony](https://img.shields.io/badge/Harmony-9ece6a?style=for-the-badge) ![LIANA](https://img.shields.io/badge/LIANA-e0af68?style=for-the-badge) ![Geneformer](https://img.shields.io/badge/Geneformer-bb9af7?style=for-the-badge)
 
-## 研究兴趣
+<div align="center"><img src="assets/title-research.svg" height="52" alt="研究兴趣" /></div>
 
 | 方向 | 关心的问题 |
 |---|---|
@@ -100,7 +100,7 @@ flowchart LR
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-## 技术栈
+<div align="center"><img src="assets/title-stack.svg" height="52" alt="技术栈" /></div>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Scanpy](https://img.shields.io/badge/Scanpy-2C9CBF?style=flat-square) ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX_Runtime-005CED?style=flat-square)
 
@@ -111,7 +111,7 @@ flowchart LR
 
 <div align="center"><img src="assets/divider-anim.svg" width="100%" alt="" /></div>
 
-## 原则与问答
+<div align="center"><img src="assets/title-faq.svg" height="52" alt="原则与问答" /></div>
 
 > **结论的强度，不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说；参数选择留痕，统计口径先于结果声明。做项目是为了能被追问，而不是为了看起来完成。
 
@@ -128,7 +128,7 @@ flowchart LR
 
 </details>
 
-## 我能做什么
+<div align="center"><img src="assets/title-cando.svg" height="52" alt="我能做什么" /></div>
 
 | 🧬 生物医学数据分析 | 📈 通用数据处理 | 💻 软件开发 |
 |---|---|---|
@@ -137,7 +137,7 @@ flowchart LR
 | 通讯推断与空间定位 | 统计检验与效应量报告 | 可复现流水线与版本管理 |
 | 学术图表与分析报告 | 可视化与数据报告 | 交互式数据探索工具 |
 
-## 近期动态
+<div align="center"><img src="assets/title-timeline.svg" height="52" alt="近期动态" /></div>
 
 - **2026-12-27** 交互图谱五幕叙事上线；观星台与内镜引擎公开
 - **2026-12-26** Geneformer 嵌入基准完成；跨队列复现定版
