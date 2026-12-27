@@ -40,6 +40,9 @@
 
 <div align="center"><sub>立春 雨水 惊蛰 春分 清明 谷雨 · 立夏 小满 芒种 夏至 小暑 大暑 · 立秋 处暑 白露 秋分 寒露 霜降 · 立冬 小雪 大雪 冬至 小寒 大寒</sub></div>
 
+> 夜观天象，昼读细胞。星图与图谱，原是一回事——
+> 都是在噪声里，找不肯熄灭的光。
+
 ## ☯ 三条线，一个人
 
 <div align="center"><img src="assets/constellation2.svg" width="92%" alt="constellation" /></div>
@@ -232,6 +235,10 @@ flowchart LR
 <img src="assets/wuxing.svg" width="420" alt="五行" />
 
 <sub>五行流转，生生不息</sub>
+
+<img src="assets/seal.svg" width="72" alt="观星台印" />
+
+<sub>天行有常 · 星图自转 · 螺旋长明</sub>
 
 </div>
 
