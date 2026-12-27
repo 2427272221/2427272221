@@ -24,6 +24,14 @@
 
 做分析的习惯：先把数据处理成**可复现流水线**，再用**患者层面**统计下结论——96,699 个细胞不等于 96,699 个样本。弱信号降级、阴性结果如实报告、每个参数留决策记录。
 
+```typescript
+const pubkk = {
+  focus: ["single-cell", "spatial transcriptomics", "cancer genomics"],
+  builds: ["interactive atlas", "observatory star map", "real-time inference engine"],
+  principle: "conclusion strength ≤ evidence strength",
+};
+```
+
 <div align="center">
 
 | 🧫 96,699 | 👥 16 位患者 | 🔬 26 → 16 | 📍 3,858 | ✅ 7 项 |
