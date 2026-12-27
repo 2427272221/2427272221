@@ -42,7 +42,7 @@
 
 ### 🧬 fushiproj — 肺腺癌单细胞与空间转录组图谱
 
-<div align="center"><a href="https://github.com/2427272221/fushiproj"><img src="assets/card-fushiproj.svg" width="86%" alt="fushiproj" /></a></div>
+[![Repo](https://img.shields.io/badge/GitHub-fushiproj-181717?style=flat-square&logo=github)](https://github.com/2427272221/fushiproj) [![Atlas](https://img.shields.io/badge/%E4%BA%A4%E4%BA%92%E5%9B%BE%E8%B0%B1-Live-9ece6a?style=flat-square)](https://2427272221.github.io/fushiproj/) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
 
 基于 **GSE131907 + 10x Visium**，从质控、整合、注释到组成统计、亚群、拟时序、通讯、空间定位的完整链路。核心问题：**肿瘤相对配对正常，免疫构成发生了什么可信偏移？**
@@ -71,14 +71,14 @@
 
 ### 🔭 observatory — 《观星台》个人星图
 
-<div align="center"><a href="https://github.com/2427272221/observatory"><img src="assets/card-observatory.svg" width="86%" alt="observatory" /></a></div>
+[![Repo](https://img.shields.io/badge/GitHub-observatory-181717?style=flat-square&logo=github)](https://github.com/2427272221/observatory) [![Site](https://img.shields.io/badge/%E5%9C%A8%E7%BA%BF%E8%AE%BF%E9%97%AE-Live-6A5ACD?style=flat-square)](https://2427272221.github.io/observatory/) ![Astro](https://img.shields.io/badge/Astro%20%2B%20Three.js-FF5D01?style=flat-square&logo=astro&logoColor=white)
 
 
 Astro + Three.js 个人网站：浑天仪星盘、八个微型世界（造物/研究/视觉/影像/声音/文字/生活/远方）、真实月相与节气环，Markdown 内容点亮星位。🌐 [在线访问](https://2427272221.github.io/observatory/)
 
 ### 🎥 endoscope-rt-engine — 内镜实时推理引擎
 
-<div align="center"><a href="https://github.com/2427272221/endoscope-rt-engine"><img src="assets/card-endoscope.svg" width="86%" alt="endoscope-rt-engine" /></a></div>
+[![Repo](https://img.shields.io/badge/GitHub-endoscope--rt--engine-181717?style=flat-square&logo=github)](https://github.com/2427272221/endoscope-rt-engine) ![C++20](https://img.shields.io/badge/C%2B%2B20-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![ONNX](https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square)
 
 
 内镜视频息肉检测与跨帧追踪：C++20 三线程流水线、无锁 SPSC 覆盖环形缓冲、AVX2 预处理、ONNX Runtime CPU 推理、ByteTrack 追踪、Web 控制台。核心取舍：采集快于推理时，优先画面新鲜度而非无界排队。
