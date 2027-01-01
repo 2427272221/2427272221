@@ -10,13 +10,13 @@
 
 <sub>卷首螺旋 · 卷中星图 · 卷尾钤印</sub>
 
-[![Email](https://img.shields.io/badge/Email-fangkangkang680%40gmail.com-24292f?style=flat-square&logo=gmail&logoColor=white)](mailto:fangkangkang680@gmail.com)
-[![Atlas](https://img.shields.io/badge/交互图谱-Live-2C9CBF?style=flat-square)](https://2427272221.github.io/fushiproj/)
+[![GitHub Issues](https://img.shields.io/badge/GitHub-Issues-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/2427272221/lung-immune-atlas/issues)
+[![Atlas](https://img.shields.io/badge/交互图谱-Live-2C9CBF?style=flat-square)](https://2427272221.github.io/lung-immune-atlas/)
 [![Observatory](https://img.shields.io/badge/观星台-Live-6A5ACD?style=flat-square)](https://2427272221.github.io/observatory/)
 
 *道阻且长，行则将至。*
 
-![fushiproj last commit](https://img.shields.io/github/last-commit/2427272221/fushiproj?style=flat-square&color=2C9CBF&label=fushiproj) ![observatory last commit](https://img.shields.io/github/last-commit/2427272221/observatory?style=flat-square&color=6A5ACD&label=observatory) ![endoscope last commit](https://img.shields.io/github/last-commit/2427272221/endoscope-rt-engine?style=flat-square&color=9ece6a&label=endoscope)
+![lung-immune-atlas last commit](https://img.shields.io/github/last-commit/2427272221/lung-immune-atlas?style=flat-square&color=2C9CBF&label=lung-immune-atlas) ![observatory last commit](https://img.shields.io/github/last-commit/2427272221/observatory?style=flat-square&color=6A5ACD&label=observatory) ![endoscope last commit](https://img.shields.io/github/last-commit/2427272221/endoscope-rt-engine?style=flat-square&color=9ece6a&label=endoscope)
 
 </div>
 
@@ -53,14 +53,14 @@
 
 ## ☰ 乾 · 项目
 
-### ☰ 🧬 [fushiproj](https://github.com/2427272221/fushiproj) · [交互图谱](https://2427272221.github.io/fushiproj/)
+### ☰ 🧬 [lung-immune-atlas](https://github.com/2427272221/lung-immune-atlas) · [交互图谱](https://2427272221.github.io/lung-immune-atlas/)
 
 肺腺癌单细胞与空间转录组肿瘤微环境图谱。GSE131907 + 10x Visium，从质控、Harmony 整合、Leiden 聚类注释，到患者配对 CLR 组成统计、T/NK 亚群、拟时序、LIANA 通讯与空间解卷积的完整链路。
 
 - **7 项稳健变化**：肿瘤上皮、B 谱系、Treg 相对占比升高；AT1、NK/细胞毒 T 混合簇、巨噬、炎症单核降低（均为相对构成）
 - **三方同向复现**：GSE154826（23 对，22/23 同向）+ TCGA-LUAD（509 例）支持 Treg ↑ / NK·细胞毒 ↓ / B ↑
 - **阴性结果保留**：拟时序不支持单一效应→耗竭轨迹；Treg 空间邻近控制深度后相关 −0.005，不成立
-- 基础模型基准（Geneformer 嵌入）、五幕证据叙事交互图谱已上线；证据页收录 **45 条分级结论与 22 条阴性结果**，首屏渲染加速
+- 基础模型基准（Geneformer 嵌入）、五幕证据叙事交互图谱已上线；[证据页](https://2427272221.github.io/lung-immune-atlas/?view=evidence)收录 **55 条分级结论与 26 条阴性结果及限制**
 
 ```mermaid
 %%{init: {'theme':'dark','themeVariables':{'primaryColor':'#161a2e','primaryTextColor':'#c0caf5','primaryBorderColor':'#2C9CBF','lineColor':'#7aa2f7'}}}%%
@@ -75,7 +75,7 @@ flowchart LR
 ```
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_annotation_umap.png" width="72%" alt="16 major cell types UMAP" />
+<img src="https://raw.githubusercontent.com/2427272221/lung-immune-atlas/main/results/figures/06_annotation_umap.png" width="72%" alt="16 major cell types UMAP" />
 <br/><sub>16 大类注释 UMAP · 96,699 个细胞的真实图谱</sub>
 </div>
 
@@ -110,12 +110,12 @@ flowchart LR
 
 <table>
 <tr>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/06_marker_dotplot.png" width="100%" alt="Marker dotplot"/><br/><sub>标记基因点图</sub></td>
-<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/08_tnk_umap_uncorrected_r0p8.png" width="100%" alt="T/NK UMAP"/><br/><sub>T/NK 亚聚类</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/lung-immune-atlas/main/results/figures/06_marker_dotplot.png" width="100%" alt="Marker dotplot"/><br/><sub>标记基因点图</sub></td>
+<td align="center" width="50%"><img src="https://raw.githubusercontent.com/2427272221/lung-immune-atlas/main/results/figures/08_tnk_umap_uncorrected_r0p8.png" width="100%" alt="T/NK UMAP"/><br/><sub>T/NK 亚聚类</sub></td>
 </tr>
 <tr>
-<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/10_sender_receiver.png" width="100%" alt="Communication"/><br/><sub>细胞通讯概览</sub></td>
-<td align="center"><img src="https://raw.githubusercontent.com/2427272221/fushiproj/main/results/figures/11_focus_regions.png" width="100%" alt="Spatial regions"/><br/><sub>空间重点区域</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/lung-immune-atlas/main/results/figures/10_sender_receiver.png" width="100%" alt="Communication"/><br/><sub>细胞通讯概览</sub></td>
+<td align="center"><img src="https://raw.githubusercontent.com/2427272221/lung-immune-atlas/main/results/figures/11_focus_regions.png" width="100%" alt="Spatial regions"/><br/><sub>空间重点区域</sub></td>
 </tr>
 </table>
 
@@ -197,8 +197,8 @@ flowchart LR
 ## 合作与交流
 
 - **数据分析合作**：单细胞 / 空间转录组分析、通用数据清洗与统计报告，交付带决策记录与可复现代码
-- **学术交流**：肿瘤免疫微环境、空间组学方法、生物医学机器学习，欢迎邮件讨论
-- **反馈**：方法或结论有疑问，欢迎在 [fushiproj Issues](https://github.com/2427272221/fushiproj/issues) 提问，我会按证据强度回复
+- **学术交流**：肿瘤免疫微环境、空间组学方法、生物医学机器学习，欢迎通过 [Issues](https://github.com/2427272221/lung-immune-atlas/issues) 讨论
+- **反馈**：方法或结论有疑问，欢迎在 [lung-immune-atlas Issues](https://github.com/2427272221/lung-immune-atlas/issues) 提问，我会按证据强度回复
 
 ## 路线图
 
@@ -213,8 +213,9 @@ flowchart LR
 
 ## ☵ 坎 · 近期动态
 
+- **2027-01-01** [肺腺癌免疫图谱](https://2427272221.github.io/lung-immune-atlas/)迁至 lung-immune-atlas，[证据页](https://2427272221.github.io/lung-immune-atlas/?view=evidence)更新至 38C
 - **2026-12-31** 观星台四时天光、四季山水与守夜人陪伴层上线；内镜引擎隐私遮罩与医疗 HUD
-- **2026-12-30** 图谱证据页 45 条结论 / 22 条阴性；观星台图鉴墙、集星册、分享卡上线
+- **2026-12-30** 观星台图鉴墙、集星册、分享卡上线
 - **2026-12-29** 图谱叙事与证据链深化
 - **2026-12-27** 交互图谱五幕叙事上线；观星台与内镜引擎公开
 - **2026-12-26** Geneformer 嵌入基准完成；跨队列复现定版
@@ -224,7 +225,7 @@ flowchart LR
 
 <div align="center">
 
-对单细胞、空间组学或数据分析合作感兴趣，欢迎 [邮件联系](mailto:fangkangkang680@gmail.com)。
+对单细胞、空间组学或数据分析合作感兴趣，欢迎通过 [GitHub Issues](https://github.com/2427272221/lung-immune-atlas/issues) 联系我。请勿在公开讨论中提交个人信息或原始样本数据。
 
 *Every minute counts.*
 
