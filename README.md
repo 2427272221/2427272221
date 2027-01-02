@@ -136,6 +136,10 @@ flowchart LR
 
 *Every minute counts.*
 
+<img src="assets/wuxing.svg" width="420" alt="五行流转" />
+
+<sub>五行流转，生生不息</sub>
+
 <img src="assets/seal.svg" width="64" alt="观星台印" />
 
 <sub>天行有常 · 星图自转 · 螺旋长明</sub>
