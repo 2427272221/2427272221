@@ -4,8 +4,6 @@
 
 <img src="assets/hero-rotating.svg" width="100%" alt="pub.kk — Software Engineering × Bioinformatics" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=17&pause=1100&color=2C9CBF&center=true&vCenter=true&width=760&lines=Single-cell+%26+Spatial+Transcriptomics;Cancer+Genomics+%C2%B7+Tumor+Microenvironment;Patient-level+statistics%2C+not+pseudo-replication;Every+minute+counts." alt="typing" />
-
 **单细胞与空间转录组 · 癌症基因组学 · 实时推理系统 · 创意前端**
 
 [![交互图谱](https://img.shields.io/badge/交互图谱-Live-2C9CBF?style=flat-square)](https://2427272221.github.io/lung-immune-atlas/)
@@ -20,15 +18,23 @@
 
 > **结论的强度，不超过证据的强度。** 强信号报、弱信号降级、阴性结果如实说。
 
-| 96,699 | 16 位患者 | 26 → 16 | 3,858 | 7 项 |
-|:---:|:---:|:---:|:---:|:---:|
-| 质控后细胞 | 10 对肿瘤–正常配对 | 簇 → 大类注释 | Visium spot | 稳健组成变化 |
+<div align="center">
+
+**96,699** 质控后细胞　·　**16** 位患者（10 对配对）　·　**26 → 16** 簇到大类　·　**3,858** Visium spot　·　**7 项**稳健变化
+
+</div>
 
 <div align="center"><img src="assets/beasts-loop.svg" width="100%" alt="浑天仪 · 万兽朝宗" /></div>
 
-<div align="center"><sub>万兽朝宗，星图自转 · 东方青龙 · 北方玄武 · 西方白虎 · 南方朱雀</sub></div>
+<div align="center">
 
-> 夜观天象，昼读细胞。星图与图谱，原是一回事——都是在噪声里，找不肯熄灭的光。
+**万兽朝宗，星图自转**
+
+<sub>东方青龙 · 北方玄武 · 西方白虎 · 南方朱雀 · 二十八宿环列 · 二十四节气流转</sub>
+
+*夜观天象，昼读细胞。星图与图谱，原是一回事——都是在噪声里，找不肯熄灭的光。*
+
+</div>
 
 ## 卷一 · 三条线，一个人
 
